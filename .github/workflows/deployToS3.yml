@@ -26,4 +26,4 @@ jobs:
           aws-region: us-east-1
 
       - name: sync with S3 bucket
-        run: aws s3 sync public/ s3://cloudresumechallenge-609092547002-us-east-1-an --follow-symlinks --delete
+        run: aws s3 sync frontend/ s3://cloudresumechallenge-609092547002-us-east-1-an --follow-symlinks --delete
