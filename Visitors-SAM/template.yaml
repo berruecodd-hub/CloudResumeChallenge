@@ -1,0 +1,55 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: >
+  Visitors-SAM
+
+  SAM Template for Visitors-SAM
+
+Globals:
+  Function:
+    Timeout: 10
+
+Resources:
+  UpdaterFunction:
+    Type: AWS::Serverless::Function 
+    Properties:
+      CodeUri: counter/
+      Handler: app.lambda_handler
+      Runtime: python3.14
+      Architectures:
+        - x86_64
+      Events:
+        UpdateVisitsCount:
+          Type: Api # More info about API Event Source: https://github.com/awslabs/serverless-application-model/blob/master/versions/2016-10-31.md#api
+          Properties:
+            Path: /updater
+            Method: get
+      Policies: 
+        - DynamoDBCrudPolicy:
+          TableName:
+            !Ref DynamoTable
+  DynamoTable:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      TableName: CloudResumeVisitors
+      AttributeDefinitions:
+        - AttributeName: id
+          AttributeType: S
+      KeySchema: 
+        - AttributeName: id
+          KeyType: HASH
+      BillingMode: PAY_PER_REQUEST
+
+Outputs:
+  TableUpdaterAPI:
+    Description: "API Gateway endpoint URL for Prod stage for Table Updater function"
+    Value: !Sub "https://${ServerlessRestApi}.execute-api.${AWS::Region}.${AWS::URLSuffix}/Prod/updater"
+  TableUpdaterFunction:
+    Description: "Table Updater Lambda Function ARN"
+    Value: !GetAtt UpdaterFunction.Arn
+  DynamoTable:
+    Description: "Dynamo Table ARN"
+    Value: !GetAtt DynamoTable.Arn
+  TableUpdaterFunctionIamRole:
+    Description: "Implicit IAM Role created for Table Updater function"
+    Value: !GetAtt UpdaterFunctionRole.Arn

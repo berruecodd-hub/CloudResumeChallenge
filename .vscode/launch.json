@@ -1,0 +1,39 @@
+{
+    "configurations": [
+        {
+            "type": "aws-sam",
+            "request": "direct-invoke",
+            "name": "Visitors-SAM:HelloWorldFunction (python3.14)",
+            "invokeTarget": {
+                "target": "template",
+                "templatePath": "${workspaceFolder}/Visitors-SAM/template.yaml",
+                "logicalId": "HelloWorldFunction"
+            },
+            "lambda": {
+                "payload": {},
+                "environmentVariables": {},
+                "runtime": "python3.14"
+            }
+        },
+        {
+            "type": "aws-sam",
+            "request": "direct-invoke",
+            "name": "API Visitors-SAM:HelloWorldFunction (python3.14)",
+            "invokeTarget": {
+                "target": "api",
+                "templatePath": "${workspaceFolder}/Visitors-SAM/template.yaml",
+                "logicalId": "HelloWorldFunction"
+            },
+            "api": {
+                "path": "/hello",
+                "httpMethod": "get",
+                "payload": {
+                    "json": {}
+                }
+            },
+            "lambda": {
+                "runtime": "python3.14"
+            }
+        }
+    ]
+}
