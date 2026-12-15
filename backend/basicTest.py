@@ -1,5 +1,5 @@
-#This file is the basic test o how to update and get the new value for the visitors
-#counter. This lacks the basic lambda structure and json response for the script
+"""This file is the basic test o how to update and get the new value for the visitors
+counter. This lacks the basic lambda structure and json response for the script"""
 
 import boto3
 #Initilise the client with the resource type
