@@ -26,8 +26,8 @@ Resources:
             Method: get
       Policies: 
         - DynamoDBCrudPolicy:
-          TableName:
-            !Ref DynamoTable
+            TableName:
+              !Ref DynamoTable
   DynamoTable:
     Type: AWS::DynamoDB::Table
     Properties:
