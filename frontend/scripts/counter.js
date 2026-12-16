@@ -7,4 +7,4 @@ fetch('https://js54xfizp5.execute-api.us-east-1.amazonaws.com/Prod/updaterm')
     .then(data=>{
         document.querySelector('#visitCounter').textContent="Page visits: "+data.visits
     })
-    .catch(error=>{document.querySelector('#visitCounter').textContent="Page visits: --"})
+    
