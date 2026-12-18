@@ -28,6 +28,26 @@ Resources:
         - DynamoDBCrudPolicy:
             TableName:
               !Ref DynamoTable
+  
+  QueryFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: counter/
+      Handler: query_visitors.lambda_handler
+      Runtime: python3.14
+      Architectures:
+        - x86_64
+      Events:
+        QueryVisitsCount:
+          Type: Api
+          Properties:
+            Path: /query
+            Method: get
+      Policies:
+        - DynamoDBReadPolicy:
+            TableName:
+              !Ref DynamoTable
+      
   DynamoTable:
     Type: AWS::DynamoDB::Table
     Properties:
@@ -46,7 +66,10 @@ Outputs:
     Value: !Sub "https://${ServerlessRestApi}.execute-api.${AWS::Region}.${AWS::URLSuffix}/Prod/updater"
   TableUpdaterFunction:
     Description: "Table Updater Lambda Function ARN"
-    Value: !GetAtt UpdaterFunction.Arn
+    Value: !Sub "https://${ServerlessRestApi}.execute-api.${AWS::Region}.${AWS::URLSuffix}/Prod/query"
+  TableQueryFunction:
+    Description: "Table Query Lambda Funciton ARN"
+    Value: !GetAtt QueryFunction.Arn
   DynamoTable:
     Description: "Dynamo Table ARN"
     Value: !GetAtt DynamoTable.Arn
