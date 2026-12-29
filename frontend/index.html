@@ -1,92 +1,210 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head> 
+    <head>
         <meta charset="utf-8" />
-        <link rel="stylesheet" href="design.css" />
-        <title> Daniel Berrueco's Cloud Resume Challenge </title>
-        </title>
-        <script async src="scripts/counter.js"></script>
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="description" content="Dilan Daniel Sandoval Berrueco - AWS Certified Software Engineer Cloud Resume" />
+        <meta name="author" content="Dilan Daniel Sandoval Berrueco" />
+        <title>Daniel Berrueco's Cloud Resume Challenge</title>
+        <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico" />
+        <!-- Font Awesome icons (free version)-->
+        <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
+        <!-- Google fonts-->
+        <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700" rel="stylesheet" type="text/css" />
+        <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet" type="text/css" />
+        <!-- Core theme CSS (includes Bootstrap)-->
+        <link href="css/styles.css" rel="stylesheet" />
+        <!-- Visitor counter script-->
+        <script defer src="scripts/counter.js"></script>
     </head>
-
-    <body>
-        <nav>
-            <ul>
-                <li><a href="#presentation">Presentation</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#skills">Skills & Competencies</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#additional">Additional Experience</a></li>
-                <li id="visitCounter"></li>
-            </ul>
+    <body id="page-top">
+        <!-- Navigation-->
+        <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
+            <a class="navbar-brand js-scroll-trigger" href="#page-top">
+                <span class="d-block d-lg-none">Daniel Berrueco</span>
+                <span class="d-none d-lg-block">
+                    <img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="assets/img/profile.jpg" alt="Dilan Daniel Sandoval Berrueco" />
+                </span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navbarResponsive">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#about">Presentation</a></li>
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#additional">Additional Experience</a></li>
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#interests">Interests</a></li>
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#certifications">Certifications</a></li>
+                    <li class="nav-item mt-lg-3"><span class="nav-link text-white-50" id="visitCounter"></span></li>
+                </ul>
+            </div>
         </nav>
-
-        <div class="presentation" id="presentation">
-            <h2>Dilan Daniel Sandoval Berrueco</h2>
-            <p><a href="https://www.linkedin.com/in/daniel-berrueco "><img src="linkedin.PNG" height=20px width=20px>LinkedIn</a> | 
-                <a href="https://github.com/berruecodd-hub"><img src="github.png" height=20px width=20px>GitHub </a>
-            </p>
-            <p>
-                
-                AWS Certified Software Engineer with a solid foundation in full-stack web architecture. Highly analytical
-                <br>and currently expanding technical knowledge into complex Python application development and
-                machine learning integration.
-                <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="c2fd1896-f782-4981-b5b0-7f63e41ec0de" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js" align="center"></script>
-            </p>
+        <!-- Page Content-->
+        <div class="container-fluid p-0">
+            <!-- Presentation / About-->
+            <section class="resume-section" id="about">
+                <div class="resume-section-content">
+                    <h1 class="mb-0">
+                        Dilan Daniel
+                        <span class="text-primary">Sandoval Berrueco</span>
+                    </h1>
+                    <div class="subheading mb-5">
+                        Guadalajara, Jalisco, Mexico · AWS Certified Software Engineer
+                    </div>
+                    <p class="lead mb-5">
+                        AWS Certified Software Engineer with a solid foundation in full-stack web architecture. Highly analytical and currently expanding technical knowledge into complex Python application development and machine learning integration.
+                    </p>
+                    <div class="social-icons mb-4">
+                        <a class="social-icon" href="https://www.linkedin.com/in/daniel-berrueco" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a class="social-icon" href="https://github.com/berruecodd-hub" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    </div>
+                    <div class="mt-4">
+                        <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="c2fd1896-f782-4981-b5b0-7f63e41ec0de" data-share-badge-host="https://www.credly.com"></div>
+                        <script type="text/javascript" async src="https://cdn.credly.com/assets/utilities/embed.js"></script>
+                    </div>
+                </div>
+            </section>
+            <hr class="m-0" />
+            <!-- Education-->
+            <section class="resume-section" id="education">
+                <div class="resume-section-content">
+                    <h2 class="mb-5">Education</h2>
+                    <div class="d-flex flex-column flex-md-row justify-content-between">
+                        <div class="flex-grow-1">
+                            <h3 class="mb-0">Universidad de Guadalajara</h3>
+                            <div class="subheading mb-3">B.S. Software Engineering</div>
+                            <ul class="fa-ul mb-0">
+                                <li>
+                                    <span class="fa-li"><i class="fas fa-trophy text-warning"></i></span>
+                                    Recipient of the Bosch Mexcellence Scholarship (awarded for academic merit).
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="flex-shrink-0 ms-md-4"><span class="text-primary">June 2026</span></div>
+                    </div>
+                </div>
+            </section>
+            <hr class="m-0" />
+            <!-- Skills-->
+            <section class="resume-section" id="skills">
+                <div class="resume-section-content">
+                    <h2 class="mb-5">Skills & Competencies</h2>
+                    <div class="subheading mb-3">Technical Stack</div>
+                    <ul class="list-inline dev-icons mb-2">
+                        <li class="list-inline-item" title="Python"><i class="fab fa-python" aria-label="Python"></i></li>
+                        <li class="list-inline-item" title="PHP"><i class="fab fa-php" aria-label="PHP"></i></li>
+                        <li class="list-inline-item" title="Laravel"><i class="fab fa-laravel" aria-label="Laravel"></i></li>
+                        <li class="list-inline-item" title="MySQL"><i class="fas fa-database" aria-label="MySQL"></i></li>
+                        <li class="list-inline-item" title="Cloud Engineering / AWS"><i class="fab fa-aws" aria-label="AWS Cloud Engineering"></i></li>
+                        <li class="list-inline-item" title="Docker"><i class="fab fa-docker" aria-label="Docker"></i></li>
+                    </ul>
+                    <p class="mb-4">Python · PHP · Laravel · MySQL · Cloud Engineering · Docker</p>
+                    <div class="subheading mb-3">Languages</div>
+                    <ul class="fa-ul mb-4">
+                        <li>
+                            <span class="fa-li"><i class="fas fa-check"></i></span>
+                            Spanish (native)
+                        </li>
+                        <li>
+                            <span class="fa-li"><i class="fas fa-check"></i></span>
+                            English (C1-CAE)
+                        </li>
+                        <li>
+                            <span class="fa-li"><i class="fas fa-check"></i></span>
+                            German (A2)
+                        </li>
+                    </ul>
+                    <div class="subheading mb-3">Core Competencies</div>
+                    <ul class="fa-ul mb-0">
+                        <li>
+                            <span class="fa-li"><i class="fas fa-check"></i></span>
+                            Proactive & Resilient
+                        </li>
+                        <li>
+                            <span class="fa-li"><i class="fas fa-check"></i></span>
+                            Critical Thinking
+                        </li>
+                        <li>
+                            <span class="fa-li"><i class="fas fa-check"></i></span>
+                            Teamwork Values & Leadership
+                        </li>
+                    </ul>
+                </div>
+            </section>
+            <hr class="m-0" />
+            <!-- Projects-->
+            <section class="resume-section" id="projects">
+                <div class="resume-section-content">
+                    <h2 class="mb-5">Projects</h2>
+                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+                        <div class="flex-grow-1">
+                            <h3 class="mb-0">Market Analysis & Store Management Application (inVntal.io)</h3>
+                            <div class="subheading mb-3">Full-Stack Developer</div>
+                            <ul class="mb-0">
+                                <li>Architected and built a scalable market analysis and inventory management platform using Laravel, PHP, and Python.</li>
+                                <li>Engineered Python analytics algorithms to evaluate real-time product popularity and trends, driving automated inventory suggestions that increased client engagement by 15%.</li>
+                                <li>Designed a relational MySQL database schema with strict integrity constraints, improving data accuracy and reducing inventory discrepancies by 30%.</li>
+                                <li>Provisioned and automated production deployments on AWS Elastic Beanstalk, configuring cost-optimized infrastructure to minimize ongoing maintenance overhead.</li>
+                                <li>Configured custom domains and SSL security protocols, ensuring high availability and compliance with web security standards.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="d-flex flex-column flex-md-row justify-content-between">
+                        <div class="flex-grow-1">
+                            <h3 class="mb-0">Time and Task Management Application (TDApp)</h3>
+                            <div class="subheading mb-3">Front-End Developer</div>
+                            <ul class="mb-0">
+                                <li>Architected and implemented the front-end user interface for an ADHD-focused productivity tool using Qt Creator and Python. Built the main dashboard and a dynamic UI customization system, yielding a 90% user satisfaction rate across 15 pilot test sessions by allowing neurodivergent users to choose color palettes and typography to minimize cognitive overload.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <hr class="m-0" />
+            <!-- Additional Experience-->
+            <section class="resume-section" id="additional">
+                <div class="resume-section-content">
+                    <h2 class="mb-5">Additional Experience</h2>
+                    <div class="d-flex flex-column flex-md-row justify-content-between">
+                        <div class="flex-grow-1">
+                            <h3 class="mb-0">Social Service Staff and Team Leader</h3>
+                            <div class="subheading mb-3">FIL de Guadalajara</div>
+                            <p class="mb-0">Led the International-Hall team at the International Book Fair of Guadalajara, providing organization, managing schedules and tasks to successfully fulfill the area's logistical requirements and provide continuous support to international exhibitors.</p>
+                        </div>
+                        <div class="flex-shrink-0 ms-md-4"><span class="text-primary">2025</span></div>
+                    </div>
+                </div>
+            </section>
+            <hr class="m-0" />
+            <!-- Interests-->
+            <section class="resume-section" id="interests">
+                <div class="resume-section-content">
+                    <h2 class="mb-5">Interests</h2>
+                    <p class="mb-0">My main technical interests center on cloud infrastructure, AI development, data analysis, and project management.</p>
+                </div>
+            </section>
+            <hr class="m-0" />
+            <!-- Certifications-->
+            <section class="resume-section" id="certifications">
+                <div class="resume-section-content">
+                    <h2 class="mb-5">Certifications</h2>
+                    <ul class="fa-ul mb-0">
+                        <li>
+                            <span class="fa-li"><i class="fas fa-award text-warning"></i></span>
+                            AWS Certified Solutions Architect – Associate (2026)
+                        </li>
+                        <li>
+                            <span class="fa-li"><i class="fas fa-award text-warning"></i></span>
+                            AWS Certified Cloud Practitioner (2026)
+                        </li>
+                    </ul>
+                </div>
+            </section>
         </div>
-        
-
-        <div class="education" id="education">
-            <h3>Education</h4>
-                <hr />
-            <h4>Universidad de Guadalajara</h4>
-            <p>B.S. Software Engineering</p>
-            <ul>
-                <li>Recipient of the Bosch Mexcellence Scholarship (awarded for academic merit).</li>
-            </ul>
-        </div>
-
-        <div class="skills" id="skills">
-            <h3>Skills & Competencies</h3>
-                <hr />
-            <ul>
-                <li>Technical: Python, PHP, Laravel, MySQL, Cloud Engineering, Docker</li>
-                <li>Certificates: AWS Certified Solutions Architect – Associate (2026), AWS Certified Cloud Practitioner (2026)</li>
-                <li>Languages: Spanish (native), English (C1-CAE), German (A2)</li>
-                <li>Core Competencies: proactive, resilient, critical thinking, teamwork values, leadership</li>
-                <li>Interests: cloud infrastructure, AI development, data analysis, project management</li>
-            </ul>
-        </div>
-
-        <div class="projects" id="projects">
-            <h3>Projects</h3>
-                <hr />
-            <dl>
-            <ul>
-                <li><dt>Market Analysis & Store Management Application (inVntal.io) | Full-Stack Developer</dt></li>
-                <dd>- Architected and built a scalable market analysis and inventory management platform using Laravel, PHP, and Python.</dd>
-                <dd>- Engineered Python analytics algorithms to evaluate real-time product popularity and trends, driving automated inventory suggestions that increased client engagement by 15%.</dd>
-                <dd>- Designed a relational MySQL database schema with strict integrity constraints, improving data accuracy and reducing inventory discrepancies by 30%.</dd>
-                <dd>- Provisioned and automated production deployments on AWS Elastic Beanstalk, configuring cost-optimized infrastructure to minimize ongoing maintenance overhead.</dd>
-                <dd>- Configured custom domains and SSL security protocols, ensuring high availability and compliance with web security standards.</dd>
-
-                <li><dt>Time and Task Management Application (TDApp) | Front-End Developer</dt></li>
-                <dd>- Architected and implemented the front-end user interface for an ADHD-focused productivity tool using Qt Creator and Python. Built the main dashboard and a dynamic UI customization system, yielding a 90% user satisfaction rate across 15 pilot test sessions by allowing neurodivergent users to choose color palettes and typography to minimize cognitive overload.</dd>
-                
-            </ul>
-            </dl>
-        </div>
-
-        <div class="additional" id="additional">
-            <h3>Additional Experience</h3>
-                <hr />
-            <dl>
-            <ul>
-                <li><dt>Social Service Staff and Team Leader| FIL de Guadalajara | 2025</dt></li>
-                <dd>- Led the International-Hall team at the International Book Fair of Guadalajara, providing organization, managing schedules and tasks to successfully fulfill the area's logistical requirements and provide continuous support to international exhibitors.</dd>
-            </ul>
-            </dl>
-        </div>
-
-        <button> change user </button>
+        <!-- Bootstrap core JS-->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- Core theme JS-->
+        <script src="js/scripts.js"></script>
     </body>
 </html>
