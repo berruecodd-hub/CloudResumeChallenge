@@ -10970,3 +10970,233 @@ section.resume-section .resume-section-content {
     padding-bottom: 5rem;
   }
 }
+
+/* Tighten the huge 100vh vertical gaps from the default theme */
+section.resume-section {
+    min-height: auto;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+}
+
+@media (min-width: 992px) {
+    section.resume-section {
+        min-height: auto;
+        padding-top: 3.75rem;
+        padding-bottom: 3.75rem;
+    }
+
+    /* Keep only the hero comfortably tall on desktop */
+    section#about {
+        min-height: 80vh;
+    }
+}
+
+/* Polished cards & skill pills */
+.project-card,
+.info-card {
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 0.75rem;
+    background-color: #ffffff;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.project-card {
+    border-left: 4px solid var(--bs-primary);
+}
+
+.project-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0.5rem 1.25rem rgba(0, 0, 0, 0.08);
+}
+
+.tech-pill {
+    display: inline-block;
+    padding: 0.3rem 0.65rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    border-radius: 999px;
+    background-color: rgba(189, 93, 56, 0.1);
+    color: var(--bs-primary);
+    border: 1px solid rgba(189, 93, 56, 0.25);
+}
+
+.stat-card {
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 0.75rem;
+    padding: 1rem 1.25rem;
+    background-color: #f8f9fa;
+}
+
+.counter-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.4rem 0.85rem;
+    border-radius: 999px;
+    background-color: #f8f9fa;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #343a40;
+}
+/* === Deep Blue Theme Override === */
+:root {
+  --bs-primary: #0d3b66;
+  --bs-primary-rgb: 13, 59, 102;
+  --bs-body-color: #1e2a38;
+  --bs-body-color-rgb: 30, 42, 56;
+  --bs-link-color: #0d3b66;
+  --bs-link-hover-color: #1a5b92;
+}
+
+/* Headings */
+h1, .h1, h2, .h2, h3, .h3, h4, .h4, h5, .h5, h6, .h6 {
+  color: #102a43;
+}
+
+/* Theme utility overrides (handles hardcoded values later in the file) */
+.bg-primary {
+  background-color: rgba(var(--bs-primary-rgb), var(--bs-bg-opacity, 1)) !important;
+}
+.text-primary {
+  color: rgba(var(--bs-primary-rgb), var(--bs-text-opacity, 1)) !important;
+}
+.text-bg-primary {
+  color: #fff !important;
+  background-color: rgba(var(--bs-primary-rgb), var(--bs-bg-opacity, 1)) !important;
+}
+.link-primary {
+  color: #0d3b66 !important;
+}
+.link-primary:hover,
+.link-primary:focus {
+  color: #1a5b92 !important;
+}
+
+/* Resume theme social icon hover (common at the bottom of Start Bootstrap Resume) */
+.social-icons .social-icon:hover {
+  background-color: #0d3b66;
+}
+
+/* Buttons (switches text from #000 to #fff for contrast on deep blue) */
+.btn-primary {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: #0d3b66;
+  --bs-btn-border-color: #0d3b66;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #154e82;
+  --bs-btn-hover-border-color: #134675;
+  --bs-btn-focus-shadow-rgb: 49, 88, 125;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #0a2f52;
+  --bs-btn-active-border-color: #0a2c4d;
+  --bs-btn-disabled-color: #fff;
+  --bs-btn-disabled-bg: #0d3b66;
+  --bs-btn-disabled-border-color: #0d3b66;
+}
+.btn-outline-primary {
+  --bs-btn-color: #0d3b66;
+  --bs-btn-border-color: #0d3b66;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #0d3b66;
+  --bs-btn-hover-border-color: #0d3b66;
+  --bs-btn-focus-shadow-rgb: 13, 59, 102;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #0d3b66;
+  --bs-btn-active-border-color: #0d3b66;
+  --bs-btn-disabled-color: #0d3b66;
+  --bs-btn-disabled-border-color: #0d3b66;
+}
+.btn-link {
+  --bs-btn-focus-shadow-rgb: 49, 88, 125;
+}
+
+/* Forms & focus rings */
+.form-control:focus,
+.form-select:focus,
+.form-check-input:focus {
+  border-color: #869db3;
+  box-shadow: 0 0 0 0.25rem rgba(13, 59, 102, 0.25);
+}
+.form-check-input:checked,
+.form-check-input[type="checkbox"]:indeterminate {
+  background-color: #0d3b66;
+  border-color: #0d3b66;
+}
+.form-switch .form-check-input:focus {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='%23869db3'/%3e%3c/svg%3e");
+}
+.form-range:focus::-webkit-slider-thumb,
+.form-range:focus::-moz-range-thumb {
+  box-shadow: 0 0 0 1px #fff, 0 0 0 0.25rem rgba(13, 59, 102, 0.25);
+}
+.form-range::-webkit-slider-thumb,
+.form-range::-moz-range-thumb {
+  background-color: #0d3b66;
+}
+.form-range::-webkit-slider-thumb:active,
+.form-range::-moz-range-thumb:active {
+  background-color: #b6c4d1;
+}
+.btn-close:focus {
+  box-shadow: 0 0 0 0.25rem rgba(13, 59, 102, 0.25);
+}
+
+/* Components */
+.dropdown-menu {
+  --bs-dropdown-link-active-bg: #0d3b66;
+}
+.dropdown-menu-dark {
+  --bs-dropdown-link-active-bg: #0d3b66;
+}
+.nav-pills {
+  --bs-nav-pills-link-active-bg: #0d3b66;
+}
+.accordion {
+  --bs-accordion-btn-active-icon: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%230c355c'%3e%3cpath fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
+  --bs-accordion-btn-focus-border-color: #869db3;
+  --bs-accordion-btn-focus-box-shadow: 0 0 0 0.25rem rgba(13, 59, 102, 0.25);
+  --bs-accordion-active-color: #0c355c;
+  --bs-accordion-active-bg: #e7ebf0;
+}
+.pagination {
+  --bs-pagination-focus-box-shadow: 0 0 0 0.25rem rgba(13, 59, 102, 0.25);
+  --bs-pagination-active-bg: #0d3b66;
+  --bs-pagination-active-border-color: #0d3b66;
+}
+.progress {
+  --bs-progress-bar-bg: #0d3b66;
+}
+.list-group {
+  --bs-list-group-active-bg: #0d3b66;
+  --bs-list-group-active-border-color: #0d3b66;
+}
+.list-group-item-primary {
+  color: #08233d;
+  background-color: #cfd8e0;
+}
+.list-group-item-primary.list-group-item-action:hover,
+.list-group-item-primary.list-group-item-action:focus {
+  color: #08233d;
+  background-color: #bac2ca;
+}
+.list-group-item-primary.list-group-item-action.active {
+  color: #fff;
+  background-color: #08233d;
+  border-color: #08233d;
+}
+.alert-primary {
+  --bs-alert-color: #08233d;
+  --bs-alert-bg: #cfd8e0;
+  --bs-alert-border-color: #b6c4d1;
+}
+.alert-primary .alert-link {
+  color: #061c31;
+}
+.table-primary {
+  --bs-table-bg: #cfd8e0;
+  --bs-table-border-color: #bac2ca;
+  --bs-table-striped-bg: #c5cdd5;
+  --bs-table-active-bg: #bac2ca;
+  --bs-table-hover-bg: #bfc8cf;
+}

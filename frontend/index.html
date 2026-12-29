@@ -30,16 +30,16 @@
             <div class="collapse navbar-collapse" id="navbarResponsive">
                 <ul class="navbar-nav">
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#about">Presentation</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#education">Education</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#skills">Skills</a></li>
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#projects">Projects</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#additional">Additional Experience</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#interests">Interests</a></li>
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#additional">Experience</a></li>
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#certifications">Certifications</a></li>
-                    <li class="nav-item mt-lg-3"><span class="nav-link text-white-50" id="visitCounter"></span></li>
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#interests">Interests</a></li>
                 </ul>
             </div>
         </nav>
+
         <!-- Page Content-->
         <div class="container-fluid p-0">
             <!-- Presentation / About-->
@@ -49,31 +49,286 @@
                         Dilan Daniel
                         <span class="text-primary">Sandoval Berrueco</span>
                     </h1>
-                    <div class="subheading mb-5">
+                    <div class="subheading mb-4">
                         Guadalajara, Jalisco, Mexico · AWS Certified Software Engineer
                     </div>
-                    <p class="lead mb-5">
-                        AWS Certified Software Engineer with a solid foundation in full-stack web architecture. Highly analytical and currently expanding technical knowledge into complex Python application development and machine learning integration.
+                    <p class="lead mb-4">
+                        AWS Certified Software Engineer with a solid foundation in full-stack web architecture and cloud infrastructure. Highly analytical and focused on building reliable Python backends, serverless AWS deployments, and data-driven applications with automated CI/CD workflows.
                     </p>
-                    <div class="social-icons mb-4">
-                        <a class="social-icon" href="https://www.linkedin.com/in/daniel-berrueco" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                        <a class="social-icon" href="https://github.com/berruecodd-hub" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+
+                    <div class="d-flex flex-wrap align-items-center gap-3 mb-5">
+                        <div class="social-icons mb-0">
+                            <a class="social-icon" href="https://www.linkedin.com/in/daniel-berrueco" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a class="social-icon" href="https://github.com/berruecodd-hub" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        </div>
+                        <span class="counter-pill">
+                            <i class="fas fa-eye text-primary"></i>
+                            <span id="visitCounter">Loading views...</span>
+                        </span>
                     </div>
-                    <div class="mt-4">
-                        <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="c2fd1896-f782-4981-b5b0-7f63e41ec0de" data-share-badge-host="https://www.credly.com"></div>
-                        <script type="text/javascript" async src="https://cdn.credly.com/assets/utilities/embed.js"></script>
+
+                    <!-- Quick Highlights Strip-->
+                    <div class="row g-3">
+                        <div class="col-sm-6 col-lg-4">
+                            <div class="stat-card h-100">
+                                <div class="text-primary fw-bold fs-4 mb-1">2× AWS Certified</div>
+                                <div class="small text-muted">Solutions Architect – Associate &amp; Cloud Practitioner (2026)</div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-4">
+                            <div class="stat-card h-100">
+                                <div class="text-primary fw-bold fs-4 mb-1">Full-Stack &amp; Cloud</div>
+                                <div class="small text-muted">Serverless AWS, Laravel, FastAPI, Python &amp; SQL/NoSQL</div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-4">
+                            <div class="stat-card h-100">
+                                <div class="text-primary fw-bold fs-4 mb-1">Trilingual</div>
+                                <div class="small text-muted">Spanish (Native) · English (C1-CAE) · German (A2)</div>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </section>
             <hr class="m-0" />
+
+            <!-- Projects-->
+            <section class="resume-section" id="projects">
+                <div class="resume-section-content">
+                    <h2 class="mb-4">Projects</h2>
+                    <div class="row g-4">
+                        <!-- Cloud Resume Challenge -->
+                        <div class="col-lg-6">
+                            <div class="project-card p-4 h-100 d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                                    <div>
+                                        <h3 class="h4 mb-1">Cloud Resume Website (berruecodd.dev)</h3>
+                                        <div class="subheading small text-primary">Cloud &amp; Serverless Developer</div>
+                                    </div>
+                                    <span class="badge bg-light text-dark border flex-shrink-0">Dec 2026</span>
+                                </div>
+                                <ul class="small mb-3 ps-3 flex-grow-1">
+                                    <li>Hosted static resume site on Amazon S3 behind CloudFront with custom domain routing and ACM SSL/TLS encryption, including a <code>www</code>-to-apex redirect.</li>
+                                    <li>Built an API Gateway + Python 3.14 Lambda backend connected to DynamoDB to track and return live visitor counts with strict origin-locked CORS.</li>
+                                    <li>Defined serverless infrastructure with AWS SAM and automated front-end/back-end deployments through GitHub Actions CI/CD workflows.</li>
+                                </ul>
+                                <div class="d-flex flex-wrap gap-2 mb-3">
+                                    <span class="tech-pill">AWS SAM</span>
+                                    <span class="tech-pill">Lambda (Python)</span>
+                                    <span class="tech-pill">DynamoDB</span>
+                                    <span class="tech-pill">CloudFront</span>
+                                    <span class="tech-pill">S3</span>
+                                    <span class="tech-pill">GitHub Actions</span>
+                                </div>
+                                <div class="d-flex gap-2">
+                                    <a href="https://berruecodd.dev" class="btn btn-outline-primary btn-sm" target="_blank" rel="noopener noreferrer">
+                                        <i class="fas fa-globe me-1"></i> Live Site
+                                    </a>
+                                    <a href="https://github.com/berruecodd-hub/CloudResumeChallenge" class="btn btn-outline-secondary btn-sm" target="_blank" rel="noopener noreferrer">
+                                        <i class="fab fa-github me-1"></i> GitHub
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- inVntal.io -->
+                        <div class="col-lg-6">
+                            <div class="project-card p-4 h-100 d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                                    <div>
+                                        <h3 class="h4 mb-1">Market Analysis &amp; Store Management (inVntal.io)</h3>
+                                        <div class="subheading small text-primary">Full-Stack Developer</div>
+                                    </div>
+                                    <span class="badge bg-light text-dark border flex-shrink-0">2026</span>
+                                </div>
+                                <ul class="small mb-3 ps-3 flex-grow-1">
+                                    <li>Architected a scalable market trend and inventory platform using Laravel 12, PHP, MySQL, and Mercado Libre API integrations.</li>
+                                    <li>Engineered Python analytics workflows (scikit-learn KMeans and Random Forest) for automated inventory suggestions, increasing client engagement by 15%.</li>
+                                    <li>Designed a relational MySQL schema with strict integrity constraints, reducing inventory discrepancies by 30%.</li>
+                                    <li>Deployed production services on AWS Elastic Beanstalk, RDS, containerized Lambda (ECR), and Amazon Bedrock with custom domains and SSL.</li>
+                                </ul>
+                                <div class="d-flex flex-wrap gap-2 mb-3">
+                                    <span class="tech-pill">Laravel 12</span>
+                                    <span class="tech-pill">PHP</span>
+                                    <span class="tech-pill">MySQL</span>
+                                    <span class="tech-pill">scikit-learn</span>
+                                    <span class="tech-pill">Elastic Beanstalk</span>
+                                    <span class="tech-pill">Bedrock</span>
+                                </div>
+                                <div class="d-flex gap-2">
+                                    <a href="https://github.com/berruecodd-hub/inVntal.io" class="btn btn-outline-secondary btn-sm" target="_blank" rel="noopener noreferrer">
+                                        <i class="fab fa-github me-1"></i> GitHub
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Manufacturing Data Pipeline -->
+                        <div class="col-lg-6">
+                            <div class="project-card p-4 h-100 d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                                    <div>
+                                        <h3 class="h4 mb-1">Manufacturing Data Pipeline &amp; PDF API</h3>
+                                        <div class="subheading small text-primary">Python Backend Developer</div>
+                                    </div>
+                                    <span class="badge bg-light text-dark border flex-shrink-0">Dec 2026</span>
+                                </div>
+                                <ul class="small mb-3 ps-3 flex-grow-1">
+                                    <li>Built a modular Python data-cleaning and analytics pipeline with pandas, flagging errors prior to imputation and tracking dropped rows for auditability.</li>
+                                    <li>Computed production KPIs and generated formatted, downloadable PDF reports automatically via ReportLab.</li>
+                                    <li>Wrapped the workflow in a FastAPI service deployed on Render and verified core cleaning/analytics logic with automated pytest test suites.</li>
+                                </ul>
+                                <div class="d-flex flex-wrap gap-2 mb-3">
+                                    <span class="tech-pill">FastAPI</span>
+                                    <span class="tech-pill">Python</span>
+                                    <span class="tech-pill">pandas</span>
+                                    <span class="tech-pill">ReportLab</span>
+                                    <span class="tech-pill">pytest</span>
+                                    <span class="tech-pill">Render</span>
+                                </div>
+                                <div class="d-flex gap-2">
+                                    <a href="https://github.com/berruecodd-hub/software-technical-assessment" class="btn btn-outline-secondary btn-sm" target="_blank" rel="noopener noreferrer">
+                                        <i class="fab fa-github me-1"></i> GitHub
+                                    </a>
+                                    <a href="https://danielberrueco-technical-assessment.onrender.com/" class="btn btn-outline-primary btn-sm" target="_blank" rel="noopener noreferrer">
+                                        <i class="fas fa-globe me-1"></i> Live Site
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- TDApp -->
+                        <div class="col-lg-6">
+                            <div class="project-card p-4 h-100 d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                                    <div>
+                                        <h3 class="h4 mb-1">Time &amp; Task Management App (TDApp)</h3>
+                                        <div class="subheading small text-primary">Front-End Developer</div>
+                                    </div>
+                                    <span class="badge bg-light text-dark border flex-shrink-0">July 2026</span>
+                                </div>
+                                <ul class="small mb-3 ps-3 flex-grow-1">
+                                    <li>Designed and implemented the desktop front-end interface for an ADHD-focused productivity tool using Python and Qt Creator.</li>
+                                    <li>Built the main dashboard and a dynamic UI customization system allowing users to tailor color palettes and typography to reduce cognitive overload.</li>
+                                    <li>Achieved a 90% user satisfaction rate across 15 pilot testing sessions.</li>
+                                </ul>
+                                <div class="d-flex flex-wrap gap-2 mb-3">
+                                    <span class="tech-pill">Python</span>
+                                    <span class="tech-pill">Qt Creator</span>
+                                    <span class="tech-pill">UI/UX Design</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <hr class="m-0" />
+
+            <!-- Skills-->
+            <section class="resume-section" id="skills">
+                <div class="resume-section-content">
+                    <h2 class="mb-4">Skills &amp; Competencies</h2>
+                    <ul class="list-inline dev-icons mb-4">
+                        <li class="list-inline-item" title="Python"><i class="fab fa-python" aria-label="Python"></i></li>
+                        <li class="list-inline-item" title="AWS"><i class="fab fa-aws" aria-label="AWS"></i></li>
+                        <li class="list-inline-item" title="PHP"><i class="fab fa-php" aria-label="PHP"></i></li>
+                        <li class="list-inline-item" title="Laravel"><i class="fab fa-laravel" aria-label="Laravel"></i></li>
+                        <li class="list-inline-item" title="Docker"><i class="fab fa-docker" aria-label="Docker"></i></li>
+                        <li class="list-inline-item" title="Databases"><i class="fas fa-database" aria-label="Databases"></i></li>
+                        <li class="list-inline-item" title="Git"><i class="fab fa-git-alt" aria-label="Git"></i></li>
+                        <li class="list-inline-item" title="HTML5"><i class="fab fa-html5" aria-label="HTML5"></i></li>
+                        <li class="list-inline-item" title="CSS3"><i class="fab fa-css3-alt" aria-label="CSS3"></i></li>
+                    </ul>
+
+                    <div class="row g-4 mb-4">
+                        <div class="col-md-4">
+                            <div class="info-card p-3 h-100">
+                                <div class="subheading small mb-3 text-primary">
+                                    <i class="fas fa-cloud me-1"></i> Cloud &amp; DevOps
+                                </div>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="tech-pill">EC2</span>
+                                    <span class="tech-pill">Elastic Beanstalk</span>
+                                    <span class="tech-pill">Lambda</span>
+                                    <span class="tech-pill">S3</span>
+                                    <span class="tech-pill">CloudFront</span>
+                                    <span class="tech-pill">API Gateway</span>
+                                    <span class="tech-pill">DynamoDB</span>
+                                    <span class="tech-pill">RDS</span>
+                                    <span class="tech-pill">ECR</span>
+                                    <span class="tech-pill">VPC &amp; IAM</span>
+                                    <span class="tech-pill">ACM</span>
+                                    <span class="tech-pill">Bedrock</span>
+                                    <span class="tech-pill">AWS SAM</span>
+                                    <span class="tech-pill">Docker</span>
+                                    <span class="tech-pill">GitHub Actions</span>
+                                    <span class="tech-pill">Linux</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="info-card p-3 h-100">
+                                <div class="subheading small mb-3 text-primary">
+                                    <i class="fas fa-server me-1"></i> Backend &amp; Data
+                                </div>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="tech-pill">Python</span>
+                                    <span class="tech-pill">PHP</span>
+                                    <span class="tech-pill">Laravel 12</span>
+                                    <span class="tech-pill">FastAPI</span>
+                                    <span class="tech-pill">MySQL</span>
+                                    <span class="tech-pill">pandas</span>
+                                    <span class="tech-pill">scikit-learn</span>
+                                    <span class="tech-pill">ReportLab</span>
+                                    <span class="tech-pill">pytest</span>
+                                    <span class="tech-pill">REST APIs</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="info-card p-3 h-100">
+                                <div class="subheading small mb-3 text-primary">
+                                    <i class="fas fa-laptop-code me-1"></i> Frontend, Tools &amp; Languages
+                                </div>
+                                <div class="d-flex flex-wrap gap-2 mb-3">
+                                    <span class="tech-pill">HTML5</span>
+                                    <span class="tech-pill">CSS3</span>
+                                    <span class="tech-pill">Bootstrap</span>
+                                    <span class="tech-pill">JavaScript</span>
+                                    <span class="tech-pill">Qt Creator</span>
+                                    <span class="tech-pill">Git</span>
+                                </div>
+                                <ul class="fa-ul small mb-0">
+                                    <li><span class="fa-li"><i class="fas fa-language text-primary"></i></span><strong>Spanish:</strong> Native</li>
+                                    <li><span class="fa-li"><i class="fas fa-language text-primary"></i></span><strong>English:</strong> C1 (CAE)</li>
+                                    <li><span class="fa-li"><i class="fas fa-language text-primary"></i></span><strong>German:</strong> A2</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="subheading small mb-2">Core Competencies</div>
+                    <div class="d-flex flex-wrap gap-2">
+                        <span class="badge rounded-pill bg-light text-dark border px-3 py-2">Proactive &amp; Resilient</span>
+                        <span class="badge rounded-pill bg-light text-dark border px-3 py-2">Critical Thinking</span>
+                        <span class="badge rounded-pill bg-light text-dark border px-3 py-2">Teamwork Values</span>
+                        <span class="badge rounded-pill bg-light text-dark border px-3 py-2">Leadership</span>
+                        <span class="badge rounded-pill bg-light text-dark border px-3 py-2">Analytical Problem-Solving</span>
+                    </div>
+                </div>
+            </section>
+            <hr class="m-0" />
+
             <!-- Education-->
             <section class="resume-section" id="education">
                 <div class="resume-section-content">
-                    <h2 class="mb-5">Education</h2>
-                    <div class="d-flex flex-column flex-md-row justify-content-between">
+                    <h2 class="mb-4">Education</h2>
+                    <div class="d-flex flex-column flex-md-row justify-content-between mb-4">
                         <div class="flex-grow-1">
                             <h3 class="mb-0">Universidad de Guadalajara</h3>
-                            <div class="subheading mb-3">B.S. Software Engineering</div>
+                            <div class="subheading mb-2">B.S. Software Engineering</div>
                             <ul class="fa-ul mb-0">
                                 <li>
                                     <span class="fa-li"><i class="fas fa-trophy text-warning"></i></span>
@@ -86,122 +341,78 @@
                 </div>
             </section>
             <hr class="m-0" />
-            <!-- Skills-->
-            <section class="resume-section" id="skills">
-                <div class="resume-section-content">
-                    <h2 class="mb-5">Skills & Competencies</h2>
-                    <div class="subheading mb-3">Technical Stack</div>
-                    <ul class="list-inline dev-icons mb-2">
-                        <li class="list-inline-item" title="Python"><i class="fab fa-python" aria-label="Python"></i></li>
-                        <li class="list-inline-item" title="PHP"><i class="fab fa-php" aria-label="PHP"></i></li>
-                        <li class="list-inline-item" title="Laravel"><i class="fab fa-laravel" aria-label="Laravel"></i></li>
-                        <li class="list-inline-item" title="MySQL"><i class="fas fa-database" aria-label="MySQL"></i></li>
-                        <li class="list-inline-item" title="Cloud Engineering / AWS"><i class="fab fa-aws" aria-label="AWS Cloud Engineering"></i></li>
-                        <li class="list-inline-item" title="Docker"><i class="fab fa-docker" aria-label="Docker"></i></li>
-                    </ul>
-                    <p class="mb-4">Python · PHP · Laravel · MySQL · Cloud Engineering · Docker</p>
-                    <div class="subheading mb-3">Languages</div>
-                    <ul class="fa-ul mb-4">
-                        <li>
-                            <span class="fa-li"><i class="fas fa-check"></i></span>
-                            Spanish (native)
-                        </li>
-                        <li>
-                            <span class="fa-li"><i class="fas fa-check"></i></span>
-                            English (C1-CAE)
-                        </li>
-                        <li>
-                            <span class="fa-li"><i class="fas fa-check"></i></span>
-                            German (A2)
-                        </li>
-                    </ul>
-                    <div class="subheading mb-3">Core Competencies</div>
-                    <ul class="fa-ul mb-0">
-                        <li>
-                            <span class="fa-li"><i class="fas fa-check"></i></span>
-                            Proactive & Resilient
-                        </li>
-                        <li>
-                            <span class="fa-li"><i class="fas fa-check"></i></span>
-                            Critical Thinking
-                        </li>
-                        <li>
-                            <span class="fa-li"><i class="fas fa-check"></i></span>
-                            Teamwork Values & Leadership
-                        </li>
-                    </ul>
-                </div>
-            </section>
-            <hr class="m-0" />
-            <!-- Projects-->
-            <section class="resume-section" id="projects">
-                <div class="resume-section-content">
-                    <h2 class="mb-5">Projects</h2>
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Market Analysis & Store Management Application (inVntal.io)</h3>
-                            <div class="subheading mb-3">Full-Stack Developer</div>
-                            <ul class="mb-0">
-                                <li>Architected and built a scalable market analysis and inventory management platform using Laravel, PHP, and Python.</li>
-                                <li>Engineered Python analytics algorithms to evaluate real-time product popularity and trends, driving automated inventory suggestions that increased client engagement by 15%.</li>
-                                <li>Designed a relational MySQL database schema with strict integrity constraints, improving data accuracy and reducing inventory discrepancies by 30%.</li>
-                                <li>Provisioned and automated production deployments on AWS Elastic Beanstalk, configuring cost-optimized infrastructure to minimize ongoing maintenance overhead.</li>
-                                <li>Configured custom domains and SSL security protocols, ensuring high availability and compliance with web security standards.</li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="d-flex flex-column flex-md-row justify-content-between">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Time and Task Management Application (TDApp)</h3>
-                            <div class="subheading mb-3">Front-End Developer</div>
-                            <ul class="mb-0">
-                                <li>Architected and implemented the front-end user interface for an ADHD-focused productivity tool using Qt Creator and Python. Built the main dashboard and a dynamic UI customization system, yielding a 90% user satisfaction rate across 15 pilot test sessions by allowing neurodivergent users to choose color palettes and typography to minimize cognitive overload.</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            <hr class="m-0" />
+
             <!-- Additional Experience-->
             <section class="resume-section" id="additional">
                 <div class="resume-section-content">
-                    <h2 class="mb-5">Additional Experience</h2>
+                    <h2 class="mb-4">Additional Experience &amp; Activities</h2>
+                    <div class="d-flex flex-column flex-md-row justify-content-between mb-4">
+                        <div class="flex-grow-1">
+                            <h3 class="mb-0">Social Service Staff &amp; Team Leader</h3>
+                            <div class="subheading mb-2">FIL-Control 2025 · FIL de Guadalajara (Expo Guadalajara)</div>
+                            <p class="mb-0">Led the International-Hall team at the International Book Fair of Guadalajara, organizing operations, coordinating schedules and tasks, fulfilling logistical requirements, and providing continuous support to international exhibitors.</p>
+                        </div>
+                        <div class="flex-shrink-0 ms-md-4"><span class="text-primary">Oct 2025 – May 2026</span></div>
+                    </div>
+
                     <div class="d-flex flex-column flex-md-row justify-content-between">
                         <div class="flex-grow-1">
-                            <h3 class="mb-0">Social Service Staff and Team Leader</h3>
-                            <div class="subheading mb-3">FIL de Guadalajara</div>
-                            <p class="mb-0">Led the International-Hall team at the International Book Fair of Guadalajara, providing organization, managing schedules and tasks to successfully fulfill the area's logistical requirements and provide continuous support to international exhibitors.</p>
+                            <h3 class="mb-0">Continuous Technical Study &amp; Workshops</h3>
+                            <div class="subheading mb-2">Self-Directed Engineering Practice</div>
+                            <p class="mb-0">Regularly sharpen practical fundamentals through Linux command-line wargames (OverTheWire Bandit), Python algorithmic challenges (HackerRank), and hands-on workshops focused on building AI agent solutions.</p>
                         </div>
-                        <div class="flex-shrink-0 ms-md-4"><span class="text-primary">2025</span></div>
+                        <div class="flex-shrink-0 ms-md-4"><span class="text-primary">2026</span></div>
                     </div>
                 </div>
             </section>
             <hr class="m-0" />
-            <!-- Interests-->
-            <section class="resume-section" id="interests">
-                <div class="resume-section-content">
-                    <h2 class="mb-5">Interests</h2>
-                    <p class="mb-0">My main technical interests center on cloud infrastructure, AI development, data analysis, and project management.</p>
-                </div>
-            </section>
-            <hr class="m-0" />
+
             <!-- Certifications-->
             <section class="resume-section" id="certifications">
                 <div class="resume-section-content">
-                    <h2 class="mb-5">Certifications</h2>
-                    <ul class="fa-ul mb-0">
-                        <li>
-                            <span class="fa-li"><i class="fas fa-award text-warning"></i></span>
-                            AWS Certified Solutions Architect – Associate (2026)
-                        </li>
-                        <li>
-                            <span class="fa-li"><i class="fas fa-award text-warning"></i></span>
-                            AWS Certified Cloud Practitioner (2026)
-                        </li>
-                    </ul>
+                    <h2 class="mb-4">Certifications</h2>
+                    <div class="row g-4 align-items-center">
+                        <div class="col-md-8">
+                            <div class="info-card p-3 mb-3 d-flex align-items-center gap-3">
+                                <i class="fas fa-award fa-2x text-warning"></i>
+                                <div>
+                                    <div class="fw-bold">AWS Certified Solutions Architect – Associate</div>
+                                    <div class="small text-muted">Amazon Web Services · Earned 2026</div>
+                                </div>
+                            </div>
+                            <div class="info-card p-3 mb-3 d-flex align-items-center gap-3">
+                                <i class="fas fa-award fa-2x text-warning"></i>
+                                <div>
+                                    <div class="fw-bold">AWS Certified Cloud Practitioner</div>
+                                    <div class="small text-muted">Amazon Web Services · Earned 2026</div>
+                                </div>
+                            </div>
+                            <div class="info-card p-3 d-flex align-items-center gap-3">
+                                <i class="fas fa-award fa-2x text-warning"></i>
+                                <div>
+                                    <div class="fw-bold">Certificate in Advanced English (CAE)</div>
+                                    <div class="small text-muted">Cambridge Assessment English · C1 Level</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 text-center">
+                            <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="c2fd1896-f782-4981-b5b0-7f63e41ec0de" data-share-badge-host="https://www.credly.com"></div>
+                            <script type="text/javascript" async src="https://cdn.credly.com/assets/utilities/embed.js"></script>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <hr class="m-0" />
+
+            <!-- Interests-->
+            <section class="resume-section" id="interests">
+                <div class="resume-section-content">
+                    <h2 class="mb-4">Interests</h2>
+                    <p class="mb-0">Outside of coding, I enjoy reading, collaborative strategy and tabletop games, and small preservation projects like digitizing vintage video archives.</p>
                 </div>
             </section>
         </div>
+
         <!-- Bootstrap core JS-->
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
         <!-- Core theme JS-->
